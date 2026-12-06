@@ -136,33 +136,33 @@
     "sector": "faculty",
     "stance": "conditional",
     "scope": "university",
-    "summary": "הנחיות כלל-מוסדיות של King's College London (לא ייחודיות ל-The Dickson Poon School of Law): King's אינה אוסרת שימוש ב-AI מסוג כלשהו, אך הדרישות וההגבלות משתנות בין תוכניות ואף בין קורסים, ועל הסטודנטים לבדוק אותן. שימוש בלתי הולם ללא ייחוס נחשב להפרת יושרה אקדמית. Microsoft Copilot זמין לכל הסטודנטים דרך חשבון ה-King's שלהם.",
-    "sourceTitle": "Generative AI: student guidance",
+    "summary": "הנחיות כלל-מוסדיות של King's College London (לא ייחודיות ל-The Dickson Poon School of Law), בנוסח מעודכן: AI אינו אסור, והאוניברסיטה מעודדת שימוש בו לתמיכה בלמידה במקום שהדבר מתאים ומותר. אופן השימוש המותר משתנה בין תחומים, מודולים ומטלות, ויש לפעול לפי הנחיות המודול והמטלה. הסטודנט אחראי לכל עבודה שהוא מגיש. Microsoft CoPilot, בחשבון King's, הוא הכלי שהאוניברסיטה מספקת לכל הסטודנטים.",
+    "sourceTitle": "Guidance for King's students (AI)",
     "sourceUrl": "https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/student-guidance",
     "sourceDate": null,
-    "evidence": "King's does not ban the use of any type of AI."
+    "evidence": "We encourage students to use AI to support their learning"
   },
   {
     "institution": "kcl",
     "sector": "papers",
-    "stance": "conditional",
+    "stance": "instructor",
     "scope": "university",
-    "summary": "הנחיה כלל-מוסדית של King's College London: סטודנטים חייבים לציין כל שימוש בכלי AI גנרטיבי בעבודות (coursework), באמצעות הצהרה המצורפת להגשה לצד רשימת המקורות. שימוש בלתי הולם ללא ייחוס נחשב להפרת יושרה אקדמית, והעונשים נעים מאזהרה רשמית ועד הרחקה.",
-    "sourceTitle": "Generative AI: student guidance",
+    "summary": "לפי הנוסח המעודכן של הנחיות King's College London (כלל-מוסדי), השימוש המותר ב-AI בעבודות נקבע בהנחיות המודול ובתדריך של כל מטלה. בניגוד לנוסח הקודם, אין עוד חובה כללית לציין כל שימוש ב-AI; חובת גילוי חלה רק במטלות או בתוכניות שדורשות זאת. שימוש בהתאם להנחיות ובאופן גלוי לא יוריד כשלעצמו את הציון.",
+    "sourceTitle": "Guidance for King's students (AI)",
     "sourceUrl": "https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/student-guidance",
     "sourceDate": null,
-    "evidence": "King's requires students to acknowledge any use of generative AI tools in coursework."
+    "evidence": "You will not normally need to disclose every use of AI"
   },
   {
     "institution": "kcl",
     "sector": "integrity",
     "stance": "conditional",
     "scope": "university",
-    "summary": "לפי ההנחיות הכלל-מוסדיות של King's College London, הגשת טקסט שנוצר ב-AI כעבודה של הסטודנט ללא אישור בכתב מהמחלקה נחשבת להפרת יושרה אקדמית. את השימוש ההוגן אפשר להגדיר ברמת התוכנית, הקורס או המטלה. King's בחרה שלא להפעיל את זיהוי ה-AI ב-Turnitin, משום שכלי הזיהוי אינם אמינים.",
-    "sourceTitle": "Macro-level guidance: University-wide principles and policy",
-    "sourceUrl": "https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/macro-level",
+    "summary": "לפי הנחיות King's College London לסטודנטים (כלל-מוסדי), אלא אם תדריך המטלה מתיר זאת במפורש, שימושים מסוימים ב-AI אינם צפויים להיות מקובלים, וחלקם עשויים להיחשב academic misconduct. בהם: הגשת תוצר של AI כעבודה עצמית כשהדבר אסור, שימוש ב-AI בבחינה או במטלה שנועדה להיעשות בלעדיו, והכללת עובדות, ציטוטים או מקורות שהופקו ב-AI בלי לבדוק אותם. (עמוד ההנחיות הכלל-מוסדיות הקודם הוסר.)",
+    "sourceTitle": "Guidance for King's students (AI)",
+    "sourceUrl": "https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/student-guidance",
     "sourceDate": null,
-    "evidence": "without written permission from their department is considered misconduct"
+    "evidence": "Some may be treated as academic misconduct."
   },
   {
     "institution": "kcl",

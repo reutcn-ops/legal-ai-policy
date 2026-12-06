@@ -132,6 +132,17 @@
     "evidence": "Using AI tools when not permitted by the instructor may constitute a breach"
   },
   {
+    "institution": "osgoode",
+    "sector": "exams",
+    "stance": "prohibited",
+    "scope": "law",
+    "summary": "לפי מזכר של סגן הדיקן לעניינים אקדמיים ב-Osgoode Hall Law School למרצי סמסטר החורף 2024, מאז בחינות חורף 2023 נאסר על סטודנטים להשתמש בכלי generative AI כדי להפיק טקסט שמוגש בבחינה, או כבסיס לטקסט כזה, אלא אם המרצה התיר זאת במפורש. האיסור חל גם על הכנת תשובות מראש באמצעות AI, ונשען על Senate Policy on Academic Honesty של York University. בבחינות במקום משתמשים ב-ExamSoft, שחוסמת גישה לכלים כאלה.",
+    "sourceTitle": "Memorandum: Due Dates for Grades and Regulations Concerning Examinations and Grading – Winter 2024",
+    "sourceUrl": "https://www.osgoode.yorku.ca/wp-content/uploads/2024/03/SOP-Grades-Memo-Winter-2024-FINAL-2024-03-24.pdf",
+    "sourceDate": null,
+    "evidence": "Students may not use any generative AI tools (e.g. ChatGPT) to produce text"
+  },
+  {
     "institution": "oxford",
     "sector": "faculty",
     "stance": "conditional",

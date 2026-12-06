@@ -132,6 +132,17 @@
     "evidence": "your original work without the use of artificial intelligence"
   },
   {
+    "institution": "toronto",
+    "sector": "training",
+    "stance": "permitted",
+    "scope": "law",
+    "summary": "לפי ידיעון הספרייה של Jackman Law (קיץ 2026), מיולי 2026 לסגל ולסטודנטים יש גישה ל-Westlaw Advantage Canada, הכולל את כלי Deep Research מבוסס ה-AI. במהלך סמסטר הסתיו מוצעות לסטודנטים הדרכות פרונטליות ומקוונות על הכלי, וכן על Lexis+ Canada with Protégé AI. הידיעה עוסקת בגישה לכלים ובהדרכה, ולא בכללי השימוש בהם בקורסים ובמטלות.",
+    "sourceTitle": "Library Newsletter InfoEXPRESS Extra: Summer 2026 Issue",
+    "sourceUrl": "https://jackmanlaw.utoronto.ca/library/library-newsletter-infoexpress-extra-summer-2026-issue",
+    "sourceDate": null,
+    "evidence": "Jackman Law faculty and students have access to the Westlaw Advantage Canada interface"
+  },
+  {
     "institution": "ubc",
     "sector": "faculty",
     "stance": "instructor",

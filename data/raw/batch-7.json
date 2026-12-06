@@ -4,11 +4,11 @@
     "sector": "faculty",
     "stance": "conditional",
     "scope": "university",
-    "summary": "לא נמצאה מדיניות ייעודית של University of Bristol Law School; חלה המדיניות הכלל-אוניברסיטאית. האוניברסיטה מגדירה ארבע קטגוריות לשימוש ב-AI במטלות להערכה: Prohibited, Minimal, Selective ו-Integral. ברירת המחדל, אם מנהל היחידה לא קבע אחרת, היא Category 2: Minimal – שימוש בבודקי איות ודקדוק בלבד, בלי שכתוב של קטעי טקסט.",
-    "sourceTitle": "Using AI in Assessment (Bristol Institute for Learning and Teaching)",
-    "sourceUrl": "https://www.bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai/using-ai-in-assessment/",
+    "summary": "לא נמצאה מדיניות ייעודית של University of Bristol Law School; חלה המדיניות הכלל-אוניברסיטאית. כל מטלה משויכת לאחת מארבע קטגוריות שימוש ב-AI: prohibited, minimal, selective ו-integral. ברירת המחדל, אם לא ניתנו הנחיות אחרות, היא Category 2: minimal – בדיקת איות ודקדוק וניסוח מחדש של ביטויים בודדים בלבד, בלי לשנות משפטים, פסקאות או את משמעות העבודה. שימוש מעבר למה שהמרצה התיר עלול להיחשב contract cheating.",
+    "sourceTitle": "Using artificial intelligence (AI) in assessments and for studying",
+    "sourceUrl": "https://www.bristol.ac.uk/students/support/academic-advice/using-artificial-intelligence/",
     "sourceDate": null,
-    "evidence": "Minimal – for example, using spell and grammar checkers to help identify mistakes"
+    "evidence": "If you have not been given any other instructions, use this as the default category"
   },
   {
     "institution": "bristol",
@@ -24,13 +24,13 @@
   {
     "institution": "bristol",
     "sector": "exams",
-    "stance": "prohibited",
+    "stance": "instructor",
     "scope": "university",
-    "summary": "מדיניות כלל-אוניברסיטאית. בחינות מושגחות במקום (in person invigilated exams) משויכות ל-Category 1: Prohibited – אין להשתמש בכלי AI כלל, כולל בודקי איות ודקדוק.",
-    "sourceTitle": "Using AI in Assessment (Bristol Institute for Learning and Teaching)",
-    "sourceUrl": "https://www.bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai/using-ai-in-assessment/",
+    "summary": "מדיניות כלל-אוניברסיטאית. עמוד ההנחיות לסגל שקבע כי בחינות מושגחות משויכות ל-Category 1: Prohibited הוסר. לפי מסמך התדריכים לסגל, איסור על AI אינו רצוי ברוב המטלות, אך בבחינות בתנאים סגורים ייתכן שיהיה צורך לאסור שימוש בו; הקטגוריה נקבעת לכל מטלה בנפרד. בהיעדר הנחיה אחרת חלה ברירת המחדל Category 2: minimal.",
+    "sourceTitle": "Assessment Briefs for Different AI Assessment Categories",
+    "sourceUrl": "https://www.bristol.ac.uk/media-library/sites/bilt/documents/AI Allowable Usage Briefs.pdf",
     "sourceDate": null,
-    "evidence": "Prohibited – no use at all, not even spell- and grammar-checkers"
+    "evidence": "in closed conditions examinations, prohibiting the use of AI may be necessary"
   },
   {
     "institution": "bristol",
@@ -206,7 +206,7 @@
     "sourceTitle": "Artificial Intelligence (Academic Integrity, University of Warwick)",
     "sourceUrl": "https://warwick.ac.uk/students/academic-essentials/academic-integrity/artificial-intelligence",
     "sourceDate": "2026-10-22",
-    "evidence": "Warwick provides access to Microsoft Co-Pilot for students and staff."
+    "evidence": "The university recommends using Co-Pilot chat for this kind of data"
   },
   {
     "institution": "nottingham",

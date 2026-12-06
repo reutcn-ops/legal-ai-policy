@@ -4,8 +4,8 @@
     "sector": "faculty",
     "stance": "instructor",
     "scope": "law",
-    "summary": "סעיף 4.9 ב-Student Handbook של University of Chicago Law School קובע כללי ברירת מחדל לשימוש ב-generative AI, אך כל מרצה רשאי לקבוע מדיניות משלו, ובלבד שכל סטייה מברירת המחדל תופיע בכתב בסילבוס הקורס ב-Canvas. ברירת המחדל: איסור מוחלט בבחינות, ואיסור על שימוש שהיה נחשב פלגיאט אילו נעשה בידי מחבר אנושי. המדיניות בתוקף מסתיו 2023 ועודכנה בסתיו 2025 ובסתיו 2026.",
-    "sourceTitle": "4.9 Law School Policy on Generative AI",
+    "summary": "סעיף 4.9 ב-Student Handbook של University of Chicago Law School קובע כללי ברירת מחדל לשימוש ב-AI, אך כל מרצה רשאי לקבוע מדיניות משלו, ובלבד שכל סטייה מברירת המחדל תופיע בכתב בסילבוס הקורס ב-Canvas. בנוסח המעודכן (סתיו 2026) ההגדרה של AI כוללת כלים גנרטיביים וגם כלים סוכניים (agentic), ונקבעת לפי הפונקציה של הכלי ולא לפי שם המוצר. ברירת המחדל: איסור מוחלט בבחינות, ואיסור על שימוש שהיה נחשב פלגיאט אילו נעשה בידי מחבר אנושי.",
+    "sourceTitle": "4.9 Law School Policy on Student Use of AI",
     "sourceUrl": "https://www.law.uchicago.edu/students/handbook/academicmatters/generative-ai",
     "sourceDate": null,
     "evidence": "each instructor can set their own policies"
@@ -15,11 +15,11 @@
     "sector": "exams",
     "stance": "prohibited",
     "scope": "law",
-    "summary": "כברירת מחדל, אלא אם המרצה קבע אחרת, השימוש ב-generative AI אסור לחלוטין בכל בחינה, ואין להזין לו prompts או להשתמש בו בכל דרך במהלך הבחינה. האיסור אינו חל על שימוש ב-AI לצורך למידה והכנה לבחינה, כל עוד אין בכך הפרה של חלק אחר במדיניות.",
-    "sourceTitle": "4.9 Law School Policy on Generative AI",
+    "summary": "כברירת מחדל, אלא אם המרצה קבע אחרת, השימוש ב-AI (כלים גנרטיביים וסוכניים) אסור לחלוטין בכל בחינה, ואין להזין לו prompts או להשתמש בו בכל דרך במהלך הבחינה. האיסור אינו חל על שימוש ב-AI לצורך למידה והכנה לבחינה, כל עוד אין בכך הפרה של חלק אחר במדיניות.",
+    "sourceTitle": "4.9 Law School Policy on Student Use of AI",
     "sourceUrl": "https://www.law.uchicago.edu/students/handbook/academicmatters/generative-ai",
     "sourceDate": null,
-    "evidence": "the use of generative AI is absolutely prohibited in any exam"
+    "evidence": "the use of AI is absolutely prohibited in any exam"
   },
   {
     "institution": "chicago",
@@ -27,7 +27,7 @@
     "stance": "conditional",
     "scope": "law",
     "summary": "בעבודות המוגשות לקבלת קרדיט, ברירת המחדל היא שאין להשתמש ב-AI באופן שהיה נחשב פלגיאט אילו נעשה בידי מחבר אנושי. סיעור מוחות והגהה מותרים בדרך כלל, אך חיבור של עבודה או חלק ממנה באמצעות AI אסור גם אם השימוש מצוין בהערות שוליים. מרצה רשאי לקבוע כללים אחרים בסילבוס.",
-    "sourceTitle": "4.9 Law School Policy on Generative AI",
+    "sourceTitle": "4.9 Law School Policy on Student Use of AI",
     "sourceUrl": "https://www.law.uchicago.edu/students/handbook/academicmatters/generative-ai",
     "sourceDate": null,
     "evidence": "to compose all or part of a paper"

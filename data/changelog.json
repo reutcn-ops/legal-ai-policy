@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "date": "2026-12-06",
+    "institution": "toronto",
+    "sector": "training",
+    "type": "new",
+    "note": "נוסף פריט חדש: מתיר."
+  },
+  {
+    "date": "2026-12-06",
+    "institution": "osgoode",
+    "sector": "exams",
+    "type": "new",
+    "note": "נוסף פריט חדש: אוסר."
+  },
+  {
+    "date": "2026-12-06",
+    "institution": "kcl",
+    "sector": "papers",
+    "type": "changed",
+    "note": "העמדה עודכנה מ\"מתיר בתנאים\" ל\"לשיקול המרצה\"."
+  },
+  {
+    "date": "2026-12-06",
+    "institution": "bristol",
+    "sector": "exams",
+    "type": "changed",
+    "note": "העמדה עודכנה מ\"אוסר\" ל\"לשיקול המרצה\"."
+  }
+]

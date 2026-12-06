@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-06",
   "items": [
     {
       "id": "harvard-faculty",
@@ -13,7 +13,7 @@
       "sourceDate": null,
       "evidence": "one may rely on and engage with artificial intelligence applications",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -28,7 +28,7 @@
       "sourceDate": null,
       "evidence": "a student is not permitted to submit a prompt to an artificial intelligence application",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -43,7 +43,7 @@
       "sourceDate": null,
       "evidence": "a student is not permitted to incorporate the output from an artificial intelligence application",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -58,7 +58,7 @@
       "sourceDate": null,
       "evidence": "will be considered academic dishonesty and may subject the student to disciplinary action",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -73,7 +73,7 @@
       "sourceDate": null,
       "evidence": "written by, or with the help of, any other person or artificial intelligence program",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -88,7 +88,7 @@
       "sourceDate": null,
       "evidence": "with additional emphasis on artificial intelligence (AI), large language models (LLMs)",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -103,7 +103,7 @@
       "sourceDate": "2023-09-20",
       "evidence": "students are expected to follow their instructors’ guidelines about permitted use of AI",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -118,7 +118,7 @@
       "sourceDate": null,
       "evidence": "Neither AI nor any other person should generate any written content for you.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -133,7 +133,7 @@
       "sourceDate": "2024-03-26",
       "evidence": "Lexis+ AI has been turned on for all Yale Law School academic accounts.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -148,7 +148,7 @@
       "sourceDate": null,
       "evidence": "Individual course instructors are free to set their own policies",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -163,7 +163,7 @@
       "sourceDate": null,
       "evidence": "is not permitted unless (1) fully disclosed in advance of its use",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -178,7 +178,7 @@
       "sourceDate": null,
       "evidence": "students may use generative AI tools to support their learning",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -193,7 +193,7 @@
       "sourceDate": null,
       "evidence": "you must always receive express approval before actually using any AI tools",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -208,7 +208,7 @@
       "sourceDate": null,
       "evidence": "Use of or consultation with generative AI is analogous to assistance from another person.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -223,7 +223,7 @@
       "sourceDate": null,
       "evidence": "a referral to Stanford's Office of Community Standards",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -238,7 +238,7 @@
       "sourceDate": null,
       "evidence": "Recommended before requesting access to the Law Library’s legal AI tools.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -253,7 +253,7 @@
       "sourceDate": "2026-06-10",
       "evidence": "Using Generative AI tools is not cheating if a faculty member approves its use",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -268,7 +268,7 @@
       "sourceDate": "2026-08-01",
       "evidence": "Individual instructors may adopt alternative course or assignment-specific policies",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -283,7 +283,7 @@
       "sourceDate": "2026-08-01",
       "evidence": "use of AI during any examination is prohibited.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -298,7 +298,7 @@
       "sourceDate": "2026-08-01",
       "evidence": "Work submitted for academic credit must be student-composed, not AI-generated.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -313,7 +313,7 @@
       "sourceDate": "2026-08-01",
       "evidence": "may not be input into an AI tool or system without the express permission",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -328,7 +328,7 @@
       "sourceDate": null,
       "evidence": "artificial intelligence tool or service has written or modified any component",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -343,7 +343,7 @@
       "sourceDate": "2026-08-01",
       "evidence": "Alleged violations of this Policy should be reported to the Associate Dean",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -358,7 +358,7 @@
       "sourceDate": "2026-08-01",
       "evidence": "specially designed AI modules embedded within selected 1L courses",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -373,7 +373,7 @@
       "sourceDate": "2026-08-01",
       "evidence": "implementing AI training during new student orientation",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -388,7 +388,7 @@
       "sourceDate": null,
       "evidence": "The school has incorporated AI into legal writing classes",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -403,7 +403,7 @@
       "sourceDate": null,
       "evidence": "Instructors have the discretion to deviate from this default rule.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -418,7 +418,7 @@
       "sourceDate": null,
       "evidence": "AI use is prohibited for any use for any purpose in any exam situation.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -433,7 +433,7 @@
       "sourceDate": null,
       "evidence": "prohibited for aid in conceptualizing, outlining, drafting, revising, translating, or editing",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -448,7 +448,7 @@
       "sourceDate": null,
       "evidence": "Violations of the policy are a student conduct violation",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -463,7 +463,7 @@
       "sourceDate": null,
       "evidence": "should be written without assistance from others, including generative AI",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -472,14 +472,14 @@
       "sector": "faculty",
       "stance": "instructor",
       "scope": "law",
-      "summary": "סעיף 4.9 ב-Student Handbook של University of Chicago Law School קובע כללי ברירת מחדל לשימוש ב-generative AI, אך כל מרצה רשאי לקבוע מדיניות משלו, ובלבד שכל סטייה מברירת המחדל תופיע בכתב בסילבוס הקורס ב-Canvas. ברירת המחדל: איסור מוחלט בבחינות, ואיסור על שימוש שהיה נחשב פלגיאט אילו נעשה בידי מחבר אנושי. המדיניות בתוקף מסתיו 2023 ועודכנה בסתיו 2025 ובסתיו 2026.",
-      "sourceTitle": "4.9 Law School Policy on Generative AI",
+      "summary": "סעיף 4.9 ב-Student Handbook של University of Chicago Law School קובע כללי ברירת מחדל לשימוש ב-AI, אך כל מרצה רשאי לקבוע מדיניות משלו, ובלבד שכל סטייה מברירת המחדל תופיע בכתב בסילבוס הקורס ב-Canvas. בנוסח המעודכן (סתיו 2026) ההגדרה של AI כוללת כלים גנרטיביים וגם כלים סוכניים (agentic), ונקבעת לפי הפונקציה של הכלי ולא לפי שם המוצר. ברירת המחדל: איסור מוחלט בבחינות, ואיסור על שימוש שהיה נחשב פלגיאט אילו נעשה בידי מחבר אנושי.",
+      "sourceTitle": "4.9 Law School Policy on Student Use of AI",
       "sourceUrl": "https://www.law.uchicago.edu/students/handbook/academicmatters/generative-ai",
       "sourceDate": null,
       "evidence": "each instructor can set their own policies",
       "verified": true,
-      "checked": "2026-11-16",
-      "changed": null
+      "checked": "2026-12-06",
+      "changed": "2026-12-06"
     },
     {
       "id": "chicago-exams",
@@ -487,14 +487,14 @@
       "sector": "exams",
       "stance": "prohibited",
       "scope": "law",
-      "summary": "כברירת מחדל, אלא אם המרצה קבע אחרת, השימוש ב-generative AI אסור לחלוטין בכל בחינה, ואין להזין לו prompts או להשתמש בו בכל דרך במהלך הבחינה. האיסור אינו חל על שימוש ב-AI לצורך למידה והכנה לבחינה, כל עוד אין בכך הפרה של חלק אחר במדיניות.",
-      "sourceTitle": "4.9 Law School Policy on Generative AI",
+      "summary": "כברירת מחדל, אלא אם המרצה קבע אחרת, השימוש ב-AI (כלים גנרטיביים וסוכניים) אסור לחלוטין בכל בחינה, ואין להזין לו prompts או להשתמש בו בכל דרך במהלך הבחינה. האיסור אינו חל על שימוש ב-AI לצורך למידה והכנה לבחינה, כל עוד אין בכך הפרה של חלק אחר במדיניות.",
+      "sourceTitle": "4.9 Law School Policy on Student Use of AI",
       "sourceUrl": "https://www.law.uchicago.edu/students/handbook/academicmatters/generative-ai",
       "sourceDate": null,
-      "evidence": "the use of generative AI is absolutely prohibited in any exam",
+      "evidence": "the use of AI is absolutely prohibited in any exam",
       "verified": true,
-      "checked": "2026-11-16",
-      "changed": null
+      "checked": "2026-12-06",
+      "changed": "2026-12-06"
     },
     {
       "id": "chicago-papers",
@@ -503,12 +503,12 @@
       "stance": "conditional",
       "scope": "law",
       "summary": "בעבודות המוגשות לקבלת קרדיט, ברירת המחדל היא שאין להשתמש ב-AI באופן שהיה נחשב פלגיאט אילו נעשה בידי מחבר אנושי. סיעור מוחות והגהה מותרים בדרך כלל, אך חיבור של עבודה או חלק ממנה באמצעות AI אסור גם אם השימוש מצוין בהערות שוליים. מרצה רשאי לקבוע כללים אחרים בסילבוס.",
-      "sourceTitle": "4.9 Law School Policy on Generative AI",
+      "sourceTitle": "4.9 Law School Policy on Student Use of AI",
       "sourceUrl": "https://www.law.uchicago.edu/students/handbook/academicmatters/generative-ai",
       "sourceDate": null,
       "evidence": "to compose all or part of a paper",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -523,7 +523,7 @@
       "sourceDate": "2026-07-09",
       "evidence": "treat writing without AI as the foundation",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -538,7 +538,7 @@
       "sourceDate": null,
       "evidence": "electronic devices will largely be prohibited (with some limited exceptions)",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -553,7 +553,7 @@
       "sourceDate": "2026-07-09",
       "evidence": "the clinics are each developing their own policies, tailored to their practice areas",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -568,7 +568,7 @@
       "sourceDate": "2026-07-09",
       "evidence": "learn how to use AI effectively and ethically",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -583,7 +583,7 @@
       "sourceDate": "2024-01-02",
       "evidence": "have decided that was too broad an approach",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -598,7 +598,7 @@
       "sourceDate": null,
       "evidence": "students are prohibited from consulting or using generative AI tools",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -613,7 +613,7 @@
       "sourceDate": null,
       "evidence": "shall be treated as if students received assistance from another person",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -628,7 +628,7 @@
       "sourceDate": null,
       "evidence": "Faculty and Students can claim a Google Gemini License by opting-in.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -643,7 +643,7 @@
       "sourceDate": "2026-09-27",
       "evidence": "Permission in one course says nothing about another.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -658,7 +658,7 @@
       "sourceDate": "2026-10-15",
       "evidence": "AI policies for exams are set by individual faculty",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -673,7 +673,7 @@
       "sourceDate": null,
       "evidence": "Only approved tools should be used to process Penn data.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -688,7 +688,7 @@
       "sourceDate": "2026-05-20",
       "evidence": "integrating multiple AI platforms into coursework and research training",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -703,7 +703,7 @@
       "sourceDate": null,
       "evidence": "artificial intelligence tools to assist in the completion of this application is prohibited",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -718,7 +718,7 @@
       "sourceDate": "2026-07-08",
       "evidence": "introducing AI within a structured framework that emphasizes critical evaluation rather than dependence",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -733,7 +733,7 @@
       "sourceDate": null,
       "evidence": "students are learning how to engage with generative AI tools effectively and ethically",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -748,7 +748,7 @@
       "sourceDate": null,
       "evidence": "Unless otherwise specified in the course syllabus or other guidance from the professor",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -763,7 +763,7 @@
       "sourceDate": null,
       "evidence": "permitted for brainstorming and researching, but it is not allowed for outlining, drafting",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -778,7 +778,7 @@
       "sourceDate": null,
       "evidence": "The use of AI is prohibited during a midterm or final exam.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -793,7 +793,7 @@
       "sourceDate": null,
       "evidence": "Students must follow closely the guidance set forth by their professor.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -808,7 +808,7 @@
       "sourceDate": null,
       "evidence": "Unauthorized use of AI tools will be treated as academic and/or professional misconduct",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -823,7 +823,7 @@
       "sourceDate": null,
       "evidence": "applicants ought not use generative artificial intelligence tools as part of their drafting process",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -838,7 +838,7 @@
       "sourceDate": null,
       "evidence": "Michigan Law is meeting this moment with tools, resources, and academic rigor",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -853,7 +853,7 @@
       "sourceDate": null,
       "evidence": "prohibit the use of generative AI in any assignments without specific permission",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -868,7 +868,7 @@
       "sourceDate": null,
       "evidence": "you may not use artificial intelligence in your classes for exams, papers, assignments",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -883,7 +883,7 @@
       "sourceDate": null,
       "evidence": "without the assistance of generative artificial intelligence",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -898,7 +898,7 @@
       "sourceDate": null,
       "evidence": "Faculty, staff, and upper-level Law students may create an account",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -913,7 +913,7 @@
       "sourceDate": null,
       "evidence": "computer programs, internet applications, and artificial intelligence",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -928,7 +928,7 @@
       "sourceDate": null,
       "evidence": "use of artificial intelligence in the process of writing any paper",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -943,7 +943,7 @@
       "sourceDate": null,
       "evidence": "written in your own voice without the help of artificial intelligence tools",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -958,7 +958,7 @@
       "sourceDate": "2026-11-11",
       "evidence": "a record number of courses directly related to AI",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -973,7 +973,7 @@
       "sourceDate": null,
       "evidence": "Unless expressly permitted by the instructor, students are prohibited from using generative AI",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -988,7 +988,7 @@
       "sourceDate": null,
       "evidence": "including improper use of content generated by artificial intelligence",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1003,7 +1003,7 @@
       "sourceDate": "2026-11-12",
       "evidence": "permitted use of AI tools is determined at the course level",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1018,7 +1018,7 @@
       "sourceDate": null,
       "evidence": "It is up to instructors to set the AI policy for their courses.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1033,7 +1033,7 @@
       "sourceDate": "2025-10-02",
       "evidence": "allow BU Law students, faculty, and staff access to the Harvey platform",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1048,7 +1048,7 @@
       "sourceDate": "2025-05-08",
       "evidence": "they learn the skills first so they can learn how to do it",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1063,7 +1063,7 @@
       "sourceDate": "2026-03-17",
       "evidence": "Lexis+ AI, Westlaw AI, and Harvey for research and drafting",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1078,7 +1078,7 @@
       "sourceDate": "2026-06-16",
       "evidence": "if a professor actually wants students to employ AI in some fashion",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1093,7 +1093,7 @@
       "sourceDate": "2026-06-16",
       "evidence": "the near-complete elimination of take-home exams",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1108,7 +1108,7 @@
       "sourceDate": null,
       "evidence": "written without assistance from others or AI Tools",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1123,7 +1123,7 @@
       "sourceDate": null,
       "evidence": "leading legal research and drafting AI services including Harvey and Legora",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1138,7 +1138,7 @@
       "sourceDate": "2026-07-08",
       "evidence": "including generative artificial intelligence programs, unless explicitly permitted by the instructor",
       "verified": false,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1153,7 +1153,7 @@
       "sourceDate": "2025-12-17",
       "evidence": "submitting as the student’s own work content produced by generative AI",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1168,7 +1168,7 @@
       "sourceDate": "2026-07-08",
       "evidence": "use of unauthorized materials, AI services and software, or devices",
       "verified": false,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1183,7 +1183,7 @@
       "sourceDate": "2026-02-23",
       "evidence": "Students, staff, and faculty can use the AI platform to assist with research",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1198,7 +1198,7 @@
       "sourceDate": null,
       "evidence": "use of AI without permission or disclosure may constitute a violation",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1213,7 +1213,7 @@
       "sourceDate": "2025-11-25",
       "evidence": "including but not limited to artificial intelligence-based tools",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1228,7 +1228,7 @@
       "sourceDate": null,
       "evidence": "has developed an AI training program for students in the clinic",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1243,7 +1243,7 @@
       "sourceDate": null,
       "evidence": "Any AI tool used with institutional data must follow approval processes.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1258,7 +1258,7 @@
       "sourceDate": "2025-08-28",
       "evidence": "Harvey extended access to students enrolled in two Advanced Legal Research courses",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1273,7 +1273,7 @@
       "sourceDate": null,
       "evidence": "using them constitutes the use of an unauthorized aid",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1288,7 +1288,7 @@
       "sourceDate": null,
       "evidence": "students may not copy or paraphrase from any generative artificial intelligence applications",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1303,8 +1303,23 @@
       "sourceDate": null,
       "evidence": "your original work without the use of artificial intelligence",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
+    },
+    {
+      "id": "toronto-training",
+      "institution": "toronto",
+      "sector": "training",
+      "stance": "permitted",
+      "scope": "law",
+      "summary": "לפי ידיעון הספרייה של Jackman Law (קיץ 2026), מיולי 2026 לסגל ולסטודנטים יש גישה ל-Westlaw Advantage Canada, הכולל את כלי Deep Research מבוסס ה-AI. במהלך סמסטר הסתיו מוצעות לסטודנטים הדרכות פרונטליות ומקוונות על הכלי, וכן על Lexis+ Canada with Protégé AI. הידיעה עוסקת בגישה לכלים ובהדרכה, ולא בכללי השימוש בהם בקורסים ובמטלות.",
+      "sourceTitle": "Library Newsletter InfoEXPRESS Extra: Summer 2026 Issue",
+      "sourceUrl": "https://jackmanlaw.utoronto.ca/library/library-newsletter-infoexpress-extra-summer-2026-issue",
+      "sourceDate": null,
+      "evidence": "Jackman Law faculty and students have access to the Westlaw Advantage Canada interface",
+      "verified": true,
+      "checked": "2026-12-06",
+      "changed": "2026-12-06"
     },
     {
       "id": "ubc-faculty",
@@ -1318,7 +1333,7 @@
       "sourceDate": null,
       "evidence": "A statement on generative artificial intelligence (GenAI) usage in student-submitted work",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1333,7 +1348,7 @@
       "sourceDate": "2025-10-09",
       "evidence": "he’s launching a course on AI and the Law as part of the new initiative",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1348,7 +1363,7 @@
       "sourceDate": null,
       "evidence": "There should be no default assumption as to the use of generative AI tools.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1363,7 +1378,7 @@
       "sourceDate": "2026-10-23",
       "evidence": "If you choose to use generative AI, we ask that you disclose it voluntarily.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1378,7 +1393,7 @@
       "sourceDate": "2026-05-01",
       "evidence": "any misuse of generative AI may result in disciplinary action",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1393,7 +1408,7 @@
       "sourceDate": null,
       "evidence": "A secure version of Microsoft Copilot has been approved at McGill.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1408,7 +1423,7 @@
       "sourceDate": null,
       "evidence": "When a syllabus is silent, assume AI use is not authorized",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1423,7 +1438,7 @@
       "sourceDate": "2024-03-22",
       "evidence": "using unapproved or undeclared human or technological assistance",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1438,7 +1453,7 @@
       "sourceDate": null,
       "evidence": "or other content creation platforms are not permitted.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1453,7 +1468,7 @@
       "sourceDate": null,
       "evidence": "Some courses will use and permit the use of artificial intelligence tools",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1468,7 +1483,7 @@
       "sourceDate": null,
       "evidence": "using AI-generated text as part of your academic work without permission or a citation",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1483,7 +1498,7 @@
       "sourceDate": "2026-04-16",
       "evidence": "formally integrate LawQi, a proprietary legal AI learning platform",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1498,7 +1513,7 @@
       "sourceDate": null,
       "evidence": "prohibits the undocumented or unreferenced use of GenAI by students",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1513,8 +1528,23 @@
       "sourceDate": null,
       "evidence": "Using AI tools when not permitted by the instructor may constitute a breach",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
+    },
+    {
+      "id": "osgoode-exams",
+      "institution": "osgoode",
+      "sector": "exams",
+      "stance": "prohibited",
+      "scope": "law",
+      "summary": "לפי מזכר של סגן הדיקן לעניינים אקדמיים ב-Osgoode Hall Law School למרצי סמסטר החורף 2024, מאז בחינות חורף 2023 נאסר על סטודנטים להשתמש בכלי generative AI כדי להפיק טקסט שמוגש בבחינה, או כבסיס לטקסט כזה, אלא אם המרצה התיר זאת במפורש. האיסור חל גם על הכנת תשובות מראש באמצעות AI, ונשען על Senate Policy on Academic Honesty של York University. בבחינות במקום משתמשים ב-ExamSoft, שחוסמת גישה לכלים כאלה.",
+      "sourceTitle": "Memorandum: Due Dates for Grades and Regulations Concerning Examinations and Grading – Winter 2024",
+      "sourceUrl": "https://www.osgoode.yorku.ca/wp-content/uploads/2024/03/SOP-Grades-Memo-Winter-2024-FINAL-2024-03-24.pdf",
+      "sourceDate": null,
+      "evidence": "Students may not use any generative AI tools (e.g. ChatGPT) to produce text",
+      "verified": true,
+      "checked": "2026-12-06",
+      "changed": "2026-12-06"
     },
     {
       "id": "oxford-faculty",
@@ -1528,7 +1558,7 @@
       "sourceDate": null,
       "evidence": "students may use permitted AI platforms in preparatory work",
       "verified": false,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1543,7 +1573,7 @@
       "sourceDate": null,
       "evidence": "AI must not be used in closed book examinations.",
       "verified": false,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1558,7 +1588,7 @@
       "sourceDate": null,
       "evidence": "AI must not be used to generate any text in submitted work",
       "verified": false,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1573,7 +1603,7 @@
       "sourceDate": null,
       "evidence": "Any unauthorised use of AI in work submitted for assessment constitutes cheating and plagiarism",
       "verified": false,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1588,7 +1618,7 @@
       "sourceDate": null,
       "evidence": "restricted to those provided to students by Oxford University",
       "verified": false,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1603,7 +1633,7 @@
       "sourceDate": null,
       "evidence": "permitted to make appropriate use of GenAI tools to support their personal study",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1618,7 +1648,7 @@
       "sourceDate": null,
       "evidence": "constitutes academic misconduct, unless explicitly stated otherwise in the assessment brief",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1633,7 +1663,7 @@
       "sourceDate": null,
       "evidence": "use AI tools as prompts for ideas or to assist in research",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1648,7 +1678,7 @@
       "sourceDate": null,
       "evidence": "The course is available to all staff and students at the University of Cambridge.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1663,7 +1693,7 @@
       "sourceDate": null,
       "evidence": "All academic departments must agree their policy on the use",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1678,7 +1708,7 @@
       "sourceDate": null,
       "evidence": "to help with any part of your assessment is strictly prohibited unless",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1693,7 +1723,7 @@
       "sourceDate": null,
       "evidence": "We do not encourage applicants to use generative Artificial Intelligence tools",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1708,7 +1738,7 @@
       "sourceDate": null,
       "evidence": "you've got free access to two AI tools: Claude and Copilot",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1723,7 +1753,7 @@
       "sourceDate": null,
       "evidence": "between 50-100% of every taught module, both undergraduate and postgraduate, is assessed securely",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1738,7 +1768,7 @@
       "sourceDate": null,
       "evidence": "prohibited by default unless explicitly authorised by the module convenor",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1753,7 +1783,7 @@
       "sourceDate": null,
       "evidence": "Secure assessments include in person examinations",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1768,7 +1798,7 @@
       "sourceDate": null,
       "evidence": "unauthorised AI usage is counted as plagiarism",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1783,7 +1813,7 @@
       "sourceDate": "2026-10-26",
       "evidence": "Presenting AI outputs as your own, original work.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1798,7 +1828,7 @@
       "sourceDate": "2024-07-29",
       "evidence": "should be appropriately acknowledged, as when using other generative AI tools",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1813,7 +1843,7 @@
       "sourceDate": "2026-01-08",
       "evidence": "including the use of AI apps such as ChatGPT, you could be committing fraud",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1828,7 +1858,7 @@
       "sourceDate": "2026-02-17",
       "evidence": "introducing ClientConnectEd - a generative AI client interview simulator",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1837,29 +1867,29 @@
       "sector": "faculty",
       "stance": "conditional",
       "scope": "university",
-      "summary": "הנחיות כלל-מוסדיות של King's College London (לא ייחודיות ל-The Dickson Poon School of Law): King's אינה אוסרת שימוש ב-AI מסוג כלשהו, אך הדרישות וההגבלות משתנות בין תוכניות ואף בין קורסים, ועל הסטודנטים לבדוק אותן. שימוש בלתי הולם ללא ייחוס נחשב להפרת יושרה אקדמית. Microsoft Copilot זמין לכל הסטודנטים דרך חשבון ה-King's שלהם.",
-      "sourceTitle": "Generative AI: student guidance",
+      "summary": "הנחיות כלל-מוסדיות של King's College London (לא ייחודיות ל-The Dickson Poon School of Law), בנוסח מעודכן: AI אינו אסור, והאוניברסיטה מעודדת שימוש בו לתמיכה בלמידה במקום שהדבר מתאים ומותר. אופן השימוש המותר משתנה בין תחומים, מודולים ומטלות, ויש לפעול לפי הנחיות המודול והמטלה. הסטודנט אחראי לכל עבודה שהוא מגיש. Microsoft CoPilot, בחשבון King's, הוא הכלי שהאוניברסיטה מספקת לכל הסטודנטים.",
+      "sourceTitle": "Guidance for King's students (AI)",
       "sourceUrl": "https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/student-guidance",
       "sourceDate": null,
-      "evidence": "King's does not ban the use of any type of AI.",
+      "evidence": "We encourage students to use AI to support their learning",
       "verified": true,
-      "checked": "2026-11-16",
-      "changed": null
+      "checked": "2026-12-06",
+      "changed": "2026-12-06"
     },
     {
       "id": "kcl-papers",
       "institution": "kcl",
       "sector": "papers",
-      "stance": "conditional",
+      "stance": "instructor",
       "scope": "university",
-      "summary": "הנחיה כלל-מוסדית של King's College London: סטודנטים חייבים לציין כל שימוש בכלי AI גנרטיבי בעבודות (coursework), באמצעות הצהרה המצורפת להגשה לצד רשימת המקורות. שימוש בלתי הולם ללא ייחוס נחשב להפרת יושרה אקדמית, והעונשים נעים מאזהרה רשמית ועד הרחקה.",
-      "sourceTitle": "Generative AI: student guidance",
+      "summary": "לפי הנוסח המעודכן של הנחיות King's College London (כלל-מוסדי), השימוש המותר ב-AI בעבודות נקבע בהנחיות המודול ובתדריך של כל מטלה. בניגוד לנוסח הקודם, אין עוד חובה כללית לציין כל שימוש ב-AI; חובת גילוי חלה רק במטלות או בתוכניות שדורשות זאת. שימוש בהתאם להנחיות ובאופן גלוי לא יוריד כשלעצמו את הציון.",
+      "sourceTitle": "Guidance for King's students (AI)",
       "sourceUrl": "https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/student-guidance",
       "sourceDate": null,
-      "evidence": "King's requires students to acknowledge any use of generative AI tools in coursework.",
+      "evidence": "You will not normally need to disclose every use of AI",
       "verified": true,
-      "checked": "2026-11-16",
-      "changed": null
+      "checked": "2026-12-06",
+      "changed": "2026-12-06"
     },
     {
       "id": "kcl-integrity",
@@ -1867,14 +1897,14 @@
       "sector": "integrity",
       "stance": "conditional",
       "scope": "university",
-      "summary": "לפי ההנחיות הכלל-מוסדיות של King's College London, הגשת טקסט שנוצר ב-AI כעבודה של הסטודנט ללא אישור בכתב מהמחלקה נחשבת להפרת יושרה אקדמית. את השימוש ההוגן אפשר להגדיר ברמת התוכנית, הקורס או המטלה. King's בחרה שלא להפעיל את זיהוי ה-AI ב-Turnitin, משום שכלי הזיהוי אינם אמינים.",
-      "sourceTitle": "Macro-level guidance: University-wide principles and policy",
-      "sourceUrl": "https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/macro-level",
+      "summary": "לפי הנחיות King's College London לסטודנטים (כלל-מוסדי), אלא אם תדריך המטלה מתיר זאת במפורש, שימושים מסוימים ב-AI אינם צפויים להיות מקובלים, וחלקם עשויים להיחשב academic misconduct. בהם: הגשת תוצר של AI כעבודה עצמית כשהדבר אסור, שימוש ב-AI בבחינה או במטלה שנועדה להיעשות בלעדיו, והכללת עובדות, ציטוטים או מקורות שהופקו ב-AI בלי לבדוק אותם. (עמוד ההנחיות הכלל-מוסדיות הקודם הוסר.)",
+      "sourceTitle": "Guidance for King's students (AI)",
+      "sourceUrl": "https://www.kcl.ac.uk/about/strategy/learning-and-teaching/ai-guidance/student-guidance",
       "sourceDate": null,
-      "evidence": "without written permission from their department is considered misconduct",
+      "evidence": "Some may be treated as academic misconduct.",
       "verified": true,
-      "checked": "2026-11-16",
-      "changed": null
+      "checked": "2026-12-06",
+      "changed": "2026-12-06"
     },
     {
       "id": "kcl-training",
@@ -1888,7 +1918,7 @@
       "sourceDate": "2025-11-17",
       "evidence": "the world's leading legal AI tools",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1903,7 +1933,7 @@
       "sourceDate": "2025-09-12",
       "evidence": "AI use may be acceptable in some scenarios, but not all.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1918,7 +1948,7 @@
       "sourceDate": null,
       "evidence": "Use of AI tools is not permitted.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1933,7 +1963,7 @@
       "sourceDate": "2024-06-13",
       "evidence": "generative artificial intelligence or machine translation such that the work",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1948,7 +1978,7 @@
       "sourceDate": "2025-09-12",
       "evidence": "Queen Mary provides access to Microsoft Copilot.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1963,7 +1993,7 @@
       "sourceDate": "2026-07-07",
       "evidence": "acceptable use of GenAI will depend on the nature and purpose of the assessment.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -1972,14 +2002,14 @@
       "sector": "faculty",
       "stance": "conditional",
       "scope": "university",
-      "summary": "לא נמצאה מדיניות ייעודית של University of Bristol Law School; חלה המדיניות הכלל-אוניברסיטאית. האוניברסיטה מגדירה ארבע קטגוריות לשימוש ב-AI במטלות להערכה: Prohibited, Minimal, Selective ו-Integral. ברירת המחדל, אם מנהל היחידה לא קבע אחרת, היא Category 2: Minimal – שימוש בבודקי איות ודקדוק בלבד, בלי שכתוב של קטעי טקסט.",
-      "sourceTitle": "Using AI in Assessment (Bristol Institute for Learning and Teaching)",
-      "sourceUrl": "https://www.bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai/using-ai-in-assessment/",
+      "summary": "לא נמצאה מדיניות ייעודית של University of Bristol Law School; חלה המדיניות הכלל-אוניברסיטאית. כל מטלה משויכת לאחת מארבע קטגוריות שימוש ב-AI: prohibited, minimal, selective ו-integral. ברירת המחדל, אם לא ניתנו הנחיות אחרות, היא Category 2: minimal – בדיקת איות ודקדוק וניסוח מחדש של ביטויים בודדים בלבד, בלי לשנות משפטים, פסקאות או את משמעות העבודה. שימוש מעבר למה שהמרצה התיר עלול להיחשב contract cheating.",
+      "sourceTitle": "Using artificial intelligence (AI) in assessments and for studying",
+      "sourceUrl": "https://www.bristol.ac.uk/students/support/academic-advice/using-artificial-intelligence/",
       "sourceDate": null,
-      "evidence": "Minimal – for example, using spell and grammar checkers to help identify mistakes",
+      "evidence": "If you have not been given any other instructions, use this as the default category",
       "verified": true,
-      "checked": "2026-11-16",
-      "changed": null
+      "checked": "2026-12-06",
+      "changed": "2026-12-06"
     },
     {
       "id": "bristol-papers",
@@ -1993,23 +2023,23 @@
       "sourceDate": null,
       "evidence": "This is the default position where additional guidance has not been provided.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
       "id": "bristol-exams",
       "institution": "bristol",
       "sector": "exams",
-      "stance": "prohibited",
+      "stance": "instructor",
       "scope": "university",
-      "summary": "מדיניות כלל-אוניברסיטאית. בחינות מושגחות במקום (in person invigilated exams) משויכות ל-Category 1: Prohibited – אין להשתמש בכלי AI כלל, כולל בודקי איות ודקדוק.",
-      "sourceTitle": "Using AI in Assessment (Bristol Institute for Learning and Teaching)",
-      "sourceUrl": "https://www.bristol.ac.uk/bilt/sharing-practice/guides/guidance-on-ai/using-ai-in-assessment/",
+      "summary": "מדיניות כלל-אוניברסיטאית. עמוד ההנחיות לסגל שקבע כי בחינות מושגחות משויכות ל-Category 1: Prohibited הוסר. לפי מסמך התדריכים לסגל, איסור על AI אינו רצוי ברוב המטלות, אך בבחינות בתנאים סגורים ייתכן שיהיה צורך לאסור שימוש בו; הקטגוריה נקבעת לכל מטלה בנפרד. בהיעדר הנחיה אחרת חלה ברירת המחדל Category 2: minimal.",
+      "sourceTitle": "Assessment Briefs for Different AI Assessment Categories",
+      "sourceUrl": "https://www.bristol.ac.uk/media-library/sites/bilt/documents/AI Allowable Usage Briefs.pdf",
       "sourceDate": null,
-      "evidence": "Prohibited – no use at all, not even spell- and grammar-checkers",
+      "evidence": "in closed conditions examinations, prohibiting the use of AI may be necessary",
       "verified": true,
-      "checked": "2026-11-16",
-      "changed": null
+      "checked": "2026-12-06",
+      "changed": "2026-12-06"
     },
     {
       "id": "bristol-admissions",
@@ -2023,7 +2053,7 @@
       "sourceDate": null,
       "evidence": "Where plagiarism or inappropriate use of AI tools is suspected, additional checks may include",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2038,7 +2068,7 @@
       "sourceDate": null,
       "evidence": "GenAI must not be used in ways that misrepresent authorship and/or breach University regulations",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2053,7 +2083,7 @@
       "sourceDate": null,
       "evidence": "the default position is that GenAI use is permitted with acknowledgement.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2068,7 +2098,7 @@
       "sourceDate": null,
       "evidence": "GenAI use is NOT permitted unless expressly indicated.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2083,7 +2113,7 @@
       "sourceDate": null,
       "evidence": "Submitting AI-generated content as your own work without appropriate acknowledgement is academic misconduct.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2098,7 +2128,7 @@
       "sourceDate": null,
       "evidence": "This course explores the relationship between artificial intelligence, societal implications",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2113,7 +2143,7 @@
       "sourceDate": "2026-07-08",
       "evidence": "Technologies may be used in a supportive capacity",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2128,7 +2158,7 @@
       "sourceDate": null,
       "evidence": "All students (including PGR students) are required to complete the",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2143,7 +2173,7 @@
       "sourceDate": "2026-09-01",
       "evidence": "Assessments must be assigned to one of the following AI categories",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2158,7 +2188,7 @@
       "sourceDate": "2026-04-21",
       "evidence": "Students should declare any use of generative AI in preparing work for assessment",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2173,7 +2203,7 @@
       "sourceDate": null,
       "evidence": "Copilot Chat is already available to University of Manchester students.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2188,7 +2218,7 @@
       "sourceDate": "2026-08-03",
       "evidence": "Warwick Law School does not encourage the use of GenAI tools for assessments",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2203,7 +2233,7 @@
       "sourceDate": "2026-08-03",
       "evidence": "not permitted to use generative AI tools such as ChatGPT during the class",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2218,7 +2248,7 @@
       "sourceDate": "2026-08-03",
       "evidence": "completion of the Law School's AI declaration is mandatory for all assessments",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2233,7 +2263,7 @@
       "sourceDate": "2024-11-20",
       "evidence": "A failure to do so constitutes an academic misconduct.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2246,9 +2276,9 @@
       "sourceTitle": "Artificial Intelligence (Academic Integrity, University of Warwick)",
       "sourceUrl": "https://warwick.ac.uk/students/academic-essentials/academic-integrity/artificial-intelligence",
       "sourceDate": "2026-10-22",
-      "evidence": "Warwick provides access to Microsoft Co-Pilot for students and staff.",
+      "evidence": "The university recommends using Co-Pilot chat for this kind of data",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2263,7 +2293,7 @@
       "sourceDate": null,
       "evidence": "Do not make any assumptions about the use of generative AI in an assessment.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2278,7 +2308,7 @@
       "sourceDate": "2026-11-04",
       "evidence": "generated and/or improved by software that is not permitted for that assessment",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2293,7 +2323,7 @@
       "sourceDate": null,
       "evidence": "the university provides access to and recommends use of Microsoft Copilot",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2308,7 +2338,7 @@
       "sourceDate": null,
       "evidence": "Different assignments will have different instructions on whether and how you can use AI",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2323,7 +2353,7 @@
       "sourceDate": null,
       "evidence": "the use of AI in an assignment without the submission of a declaration form",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2338,7 +2368,7 @@
       "sourceDate": null,
       "evidence": "Oxford Brookes student's and staff have access to the data-secure Microsoft Co-pilot AI chatbot",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2353,7 +2383,7 @@
       "sourceDate": null,
       "evidence": "those delivering modules will clarify if and how AI can be used",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2368,7 +2398,7 @@
       "sourceDate": null,
       "evidence": "any unacceptable use of AI will be considered academic misconduct",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2383,7 +2413,7 @@
       "sourceDate": null,
       "evidence": "they must not use generative AI tools to generate assignments e.g. essays",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2398,7 +2428,7 @@
       "sourceDate": "2026-09-01",
       "evidence": "Unauthorised use of generative AI software/technology/tools",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2413,7 +2443,7 @@
       "sourceDate": null,
       "evidence": "the use of generative AI within an assessment or assignment is not permitted",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2428,7 +2458,7 @@
       "sourceDate": null,
       "evidence": "unless their use has been specifically permitted by the School",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2443,7 +2473,7 @@
       "sourceDate": null,
       "evidence": "reserves the right to check any part of an application for AI generated content",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2458,7 +2488,7 @@
       "sourceDate": null,
       "evidence": "created by someone or something else, as if it was your own",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2473,7 +2503,7 @@
       "sourceDate": null,
       "evidence": "University staff and students have access to a secure platform for using GenAI tools.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2488,7 +2518,7 @@
       "sourceDate": null,
       "evidence": "Generative AI should be used to enhance practice, not to replace it.",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2503,7 +2533,7 @@
       "sourceDate": null,
       "evidence": "generated or completed by Generative Artificial Intelligence (GAI) software contrary to the guidance",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     },
     {
@@ -2518,7 +2548,7 @@
       "sourceDate": null,
       "evidence": "how far AI can resolve legal problems in real life justice contexts",
       "verified": true,
-      "checked": "2026-11-16",
+      "checked": "2026-12-06",
       "changed": null
     }
   ]
